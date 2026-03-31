@@ -1,8 +1,8 @@
 # Software Installation & Scripting Project
 
 ## Student Information
-- **Name:** Anushka Dubey
-- **Roll Number:** 24BEC10058
+- **Name:** Rutuja Ravindra Bawiskar
+- **Roll Number:** 24Boe10051
 
 ## Chosen Software
 MySQL (Relational Database Management System)
